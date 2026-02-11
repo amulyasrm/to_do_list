@@ -11,9 +11,14 @@ This is a simple student task manager project built with MongoDB, Express, React
 ### 1. Start the Server
 1. Open a terminal.
 2. Go to the server folder: `cd server`
-3. Install dependencies: `npm install`
-4. Start the server: `npm start`
-*Note: The MongoDB link is already connected.*
+3. Create a `.env` file and add your MongoDB URI:
+   ```env
+   MONGO_URI=your_mongodb_connection_string
+   JWT_SECRET=any_secret_key
+   PORT=5001
+   ```
+4. Install dependencies: `npm install`
+5. Start the server: `npm start`
 
 ### 2. Start the Frontend
 1. Open another terminal.
